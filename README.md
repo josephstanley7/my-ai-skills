@@ -55,7 +55,8 @@ That single skill turns on all four workflows together:
 
 | Item | What it does |
 | :--- | :--- |
-| `skills/` | All **519** unique skills from Antigravity, Codex, Claude, and shared folders — including `four-horsemen`, `visual-art-direction`, and `androidbox`. |
+| **[LIBRARY.md](LIBRARY.md)** | Browse all **519 skills** grouped by category with plain-English descriptions. |
+| `skills/` | Every unique skill folder from Antigravity, Codex, Claude, and shared folders — including `four-horsemen`, `visual-art-direction`, and `androidbox`. |
 | `install.ps1` | The smart Windows installer that checks for updates, skips duplicates, and installs only missing skills. |
 | `AGENTS.md` | A ready-to-drop rules file you can copy into any project so new chats start with `four-horsemen` automatically. |
 | `SETUP_PROMPT.md` | A standalone copy of the setup prompt above. |
