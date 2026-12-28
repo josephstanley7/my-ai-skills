@@ -1,0 +1,13 @@
+# Subagent task contract
+- Task name:
+- Objective:
+- Relevant skills to discover/read:
+- Context and evidence:
+- Exact files/modules:
+- Permissions (read-only / specific edits):
+- Constraints and invariants:
+- Dependencies:
+- Deliverable path and format:
+- Acceptance criteria:
+- Verification required:
+- File owner / integration plan:

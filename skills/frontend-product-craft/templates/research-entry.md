@@ -1,0 +1,11 @@
+# Reference analysis entry
+- Source/product:
+- Exact URL:
+- Date inspected:
+- Access verified? (yes/no):
+- Specific screen or flow:
+- Observed pattern:
+- Why it works (observation vs inference):
+- Application to this project:
+- What not to copy:
+- Accessibility and responsiveness considerations:
