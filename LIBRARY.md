@@ -5,17 +5,17 @@ Browse all **519 skills** included in this repository, grouped by what they help
 [← Back to README](README.md)
 
 ## Categories
-- [Core Workflows & Four Horsemen](#core-workflows-four-horsemen) (41)
-- [Design, UI & Typography](#design-ui-typography) (165)
-- [Testing, Debugging & Reviews](#testing-debugging-reviews) (23)
-- [Docs, Writing & Learning](#docs-writing-learning) (37)
-- [Languages, Frameworks & APIs](#languages-frameworks-apis) (32)
-- [Mobile & Native Apps](#mobile-native-apps) (18)
-- [Databases & Backend](#databases-backend) (51)
-- [Cloud, Hosting & DevOps](#cloud-hosting-devops) (12)
-- [Security, Auth & Compliance](#security-auth-compliance) (37)
-- [Marketing, Copy & Growth](#marketing-copy-growth) (51)
-- [General & Utilities](#general-utilities) (52)
+- [Core Workflows & Four Horsemen](#core-workflows--four-horsemen) (41)
+- [Design, UI & Typography](#design-ui--typography) (165)
+- [Testing, Debugging & Reviews](#testing-debugging--reviews) (23)
+- [Docs, Writing & Learning](#docs-writing--learning) (37)
+- [Languages, Frameworks & APIs](#languages-frameworks--apis) (32)
+- [Mobile & Native Apps](#mobile--native-apps) (18)
+- [Databases & Backend](#databases--backend) (51)
+- [Cloud, Hosting & DevOps](#cloud-hosting--devops) (12)
+- [Security, Auth & Compliance](#security-auth--compliance) (37)
+- [Marketing, Copy & Growth](#marketing-copy--growth) (51)
+- [General & Utilities](#general--utilities) (52)
 
 ## Core Workflows & Four Horsemen
 
