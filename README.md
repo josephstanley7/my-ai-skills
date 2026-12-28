@@ -65,6 +65,7 @@ It activates all four stacks together in sequence:
 | **[`LIBRARY.md`](LIBRARY.md)** | Categorized directory of all 519 skills with clickable jump links and descriptions. |
 | `skills/` | All 519 skill folders — including `four-horsemen`, `frontend-product-craft`, `visual-art-direction`, and `androidbox`. |
 | `install.ps1` | Smart Windows PowerShell installer with `-Update` (upstream update checks) and `-Force` (overwrite existing) options. |
+| `setup-apps.ps1` | Optional one-shot `winget` script to install free, open-source dev apps (Android Studio, VSCodium, Obsidian, Bruno, DBeaver, T3 Code, and more). |
 | `AGENTS.md` | Drop-in project rules file that turns on `four-horsemen` automatically in any new conversation. |
 | `SETUP_PROMPT.md` | Standalone copy of the setup prompt above. |
 
