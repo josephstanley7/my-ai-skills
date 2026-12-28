@@ -1,10 +1,18 @@
-# My AI Skills (Antigravity + Codex + Claude)
+# My AI Skills
 
-Personal backup & one-shot installer for all my AI coding agent skills, including the unified **`four-horsemen`** activator skill (**A-Stack**, **M-Stack**, **G-Stack**, and **P-Stack**).
+**Every AI skill I use, backed up in one private place — ready to set up on any new laptop in one copy-paste.**
 
-## New Device Setup Prompt (Copy & Paste)
+![519 Skills](https://img.shields.io/badge/Skills-519-0969DA?style=flat-square)
+![Windows Ready](https://img.shields.io/badge/Windows-PowerShell-2EA043?style=flat-square)
+![Private Backup](https://img.shields.io/badge/Repo-Private-6E7781?style=flat-square)
 
-Whenever you set up a new laptop, open **Antigravity** or **Codex** and paste this:
+---
+
+## Setting up a new laptop? Start here.
+
+1. Open **Antigravity** or **Codex** on the new computer.
+2. Copy the box below.
+3. Paste it into the chat and hit send.
 
 ```text
 Clone my private skills repo `https://github.com/josephstanley7/my-ai-skills.git` into `$env:USERPROFILE\my-ai-skills` (if it's already cloned, run `git pull` instead).
@@ -22,16 +30,40 @@ What it should do:
 5. Give me a short summary of what was updated, installed, and skipped per target folder.
 ```
 
-## What's Inside
-- `skills/` — All 519 unique skills consolidated from Antigravity (`~/.gemini/config/skills`), shared (`.agents/skills`), Codex (`~/.codex/skills`, including `visual-art-direction`), and Claude (`~/.claude/skills`, including `androidbox`), plus the unified **`four-horsemen`** skill.
-- `install.ps1` — Smart Windows PowerShell installer:
-  - Default: skips already-installed skills and installs only missing ones.
-  - `-Update`: checks upstream repos (`npx skills check -g` / `update -g -y` and `gstack` `git pull` + `setup.ps1`) before installing missing skills.
-  - `-Force`: overwrites existing skills from this repo's `skills/` folder.
-- `AGENTS.md` — Drop-in template rule file so any new project starts with `four-horsemen` automatically.
-- `SETUP_PROMPT.md` — Standalone copy of the setup prompt above.
+That's it. Your agent checks for updates, skips what you already have, and installs everything that's missing.
 
-## Manual Run (Without an Agent)
+---
+
+## Using the Four Horsemen (one phrase)
+
+You don't need to remember four different names. Just type:
+
+> **`use four-horsemen`** *(or `/four-horsemen`)*
+
+That single skill turns on all four workflows together:
+
+| Stack | In plain English |
+| :--- | :--- |
+| **A-Stack** | Gives the AI a memory for your project and keeps changes small and clean. |
+| **M-Stack** | Asks smart questions first, plans clearly, and tests the work. |
+| **G-Stack** | Acts like a careful engineering team — reviews plans, avoids risky commands, and checks the final work. |
+| **P-Stack** | Removes messy code and double-checks everything before calling it done. |
+
+---
+
+## What's inside this repo
+
+| Item | What it does |
+| :--- | :--- |
+| `skills/` | All **519** unique skills from Antigravity, Codex, Claude, and shared folders — including `four-horsemen`, `visual-art-direction`, and `androidbox`. |
+| `install.ps1` | The smart Windows installer that checks for updates, skips duplicates, and installs only missing skills. |
+| `AGENTS.md` | A ready-to-drop rules file you can copy into any project so new chats start with `four-horsemen` automatically. |
+| `SETUP_PROMPT.md` | A standalone copy of the setup prompt above. |
+
+---
+
+<details>
+<summary><strong>Prefer running it yourself without an AI agent?</strong></summary>
 
 ```powershell
 git clone https://github.com/josephstanley7/my-ai-skills.git "$env:USERPROFILE\my-ai-skills"
@@ -39,17 +71,21 @@ cd "$env:USERPROFILE\my-ai-skills"
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Update
 ```
 
-### Target Folders Installed To
+**Flags:**
+- Default (no flag): skips skills already installed and copies only missing ones.
+- `-Update`: checks GitHub for newer versions before installing missing skills.
+- `-Force`: replaces existing copies with the versions stored in this repo.
+
+</details>
+
+<details>
+<summary><strong>Where are skills installed on Windows?</strong></summary>
+
 - **Antigravity:** `~\.gemini\config\skills\`
-- **Shared `.agents`:** `~\.agents\skills\`
+- **Shared (`.agents`):** `~\.agents\skills\`
 - **Codex:** `~\.codex\skills\`
 - **Claude:** `~\.claude\skills\`
 
-## Using the Four Horsemen in One Call
-Call **`four-horsemen`** (or `/four-horsemen`) in any chat to activate all four stacks together:
-1. **A-Stack** (`karpathy-llm-wiki` + `karpathy-guidelines`)
-2. **M-Stack** (`grill-me`, `to-spec`, `tdd`, `diagnosing-bugs`)
-3. **G-Stack** (`gstack-office-hours`, `gstack-plan-eng-review`, `gstack-careful`, `gstack-review`, `gstack-ship`)
-4. **P-Stack** (`poteto-mode`, `thermos`, `deslop`, `unslop`)
+</details>
 
-> **Security Note:** This repository intentionally contains **only skills and setup templates** — no `.env` files, API keys, or `mcp_config.json` tokens.
+> **Safety note:** This repo only stores skills and setup guides — no `.env` files, API keys, passwords, or private tokens.
