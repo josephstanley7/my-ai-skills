@@ -1,5 +1,6 @@
-param(
+﻿param(
     [switch]$Force,
+    [switch]$Update,
     [string[]]$Targets = @('antigravity', 'agents', 'codex', 'claude')
 )
 
@@ -7,6 +8,35 @@ $ErrorActionPreference = 'Stop'
 $skillsSrc = Join-Path $PSScriptRoot 'skills'
 if (-not (Test-Path $skillsSrc)) {
     throw "skills/ folder not found next to install.ps1"
+}
+
+if ($Update) {
+    Write-Output "=== Checking upstream updates for tracked global skills ==="
+    if (Get-Command npx -ErrorAction SilentlyContinue) {
+        try {
+            & npx -y skills check -g
+            & npx -y skills update -g -y
+        } catch {
+            Write-Warning "skills CLI update check failed: $($_.Exception.Message)"
+        }
+    } else {
+        Write-Warning "npx not found — skipping upstream skills.sh update check."
+    }
+
+    $gstackDir = Join-Path $env:USERPROFILE 'gstack'
+    if (Test-Path (Join-Path $gstackDir '.git')) {
+        Write-Output "`n=== Updating G-Stack from GitHub ==="
+        try {
+            & git -C $gstackDir pull --ff-only
+            & (Join-Path $gstackDir 'setup.ps1') --host codex --no-browser --yes
+            & (Join-Path $gstackDir 'setup.ps1') --host agy --no-browser --yes
+        } catch {
+            Write-Warning "G-Stack update failed: $($_.Exception.Message)"
+        }
+    } else {
+        Write-Output "`nG-Stack repo not found at $gstackDir — skipping G-Stack upstream pull."
+    }
+    Write-Output ""
 }
 
 $targetMap = @{
